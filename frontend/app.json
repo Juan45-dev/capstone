@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Pine-Sight",
+    "slug": "pine-sight",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "pinesight",
+    "platforms": ["ios", "android", "web"],
+    "android": {
+      "package": "com.pinesight.app",
+      "permissions": ["ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION"]
+    },
+    "ios": {
+      "bundleIdentifier": "com.pinesight.app",
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Pine-Sight uses your location to geotag detections and map field boundaries."
+      }
+    }
+  }
+}

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pine-Sight Admin</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1>Pine-Sight Admin</h1>
+        <p class="muted">Local admin console</p>
+      </header>
+
+      <section id="auth-section" class="card">
+        <h2>Admin Login</h2>
+        <div class="grid">
+          <label>
+            Email
+            <input id="email" type="email" placeholder="admin@example.com" />
+          </label>
+          <label>
+            Password
+            <input id="password" type="password" placeholder="••••••••" />
+          </label>
+        </div>
+        <div class="actions">
+          <button id="login-btn">Login</button>
+        </div>
+        <p id="auth-error" class="error"></p>
+      </section>
+
+      <section id="dashboard" class="hidden">
+        <div class="actions spaced">
+          <button id="refresh-btn">Refresh</button>
+          <button id="logout-btn" class="secondary">Logout</button>
+        </div>
+
+        <section class="card">
+          <h2>Users</h2>
+          <div id="users"></div>
+        </section>
+
+        <section class="card">
+          <h2>Fields</h2>
+          <div id="fields"></div>
+        </section>
+
+        <section class="card">
+          <h2>Scans</h2>
+          <div id="scans"></div>
+        </section>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
